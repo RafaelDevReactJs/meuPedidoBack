@@ -1,0 +1,21 @@
+{
+  "name": "self-checkout",
+  "version": "1.0.0",
+  "description": "Self checkout backend",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start:dev": "nodemon index.js"
+  },
+  "author": "Rafael Nascimento",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongodb": "^7.0.0"
+  }
+}
